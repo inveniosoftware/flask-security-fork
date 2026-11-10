@@ -85,9 +85,8 @@ include = [
 [tool.babel]
 [tool.babel.compile_catalog]
 directory = "flask_security/translations/"
-use_fuzzy = true
-
 [tool.babel.extract_messages]
+project = "flask-security-invenio"
 copyright_holder = "CERN"
 msgid_bugs_address = "info@inveniosoftware.org"
 mapping_file = "pyproject.toml"
