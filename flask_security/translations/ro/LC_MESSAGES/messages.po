@@ -4,8 +4,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Nicolaie Constantinescu, 2025
 # Tibor Simko <tibor.simko@cern.ch>, 2025
+# Nicolaie Constantinescu, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-07-02 19:44+0000\n"
 "PO-Revision-Date: 2025-05-07 11:05+0000\n"
-"Last-Translator: Tibor Simko <tibor.simko@cern.ch>, 2025\n"
+"Last-Translator: Nicolaie Constantinescu, 2026\n"
 "Language-Team: Romanian (https://app.transifex.com/inveniosoftware/teams/23537/ro/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -25,71 +25,74 @@ msgstr ""
 
 #: flask_security/core.py:111
 msgid "Login Required"
-msgstr ""
+msgstr "Este necesară logarea"
 
 #: flask_security/core.py:112
 msgid "Welcome"
-msgstr ""
+msgstr "Bine ai venit"
 
 #: flask_security/core.py:113
 msgid "Please confirm your email"
-msgstr ""
+msgstr "Confirmă email-ul"
 
 #: flask_security/core.py:114
 #: flask_security/templates/security/email/reset_notice.html:1
 msgid "Your password has been reset"
-msgstr ""
+msgstr "Ți-a fost resetată parola"
 
 #: flask_security/core.py:115
 msgid "Your password has been changed"
-msgstr ""
+msgstr "Parola ta a fost modificată."
 
 #: flask_security/core.py:116
 msgid "Password reset instructions"
-msgstr ""
+msgstr "Instrucțiuni pentru resetarea parolei"
 
 #: flask_security/core.py:146
 msgid "You do not have permission to view this resource."
-msgstr ""
+msgstr "Nu ai permisiunea să vezi această resursă"
 
 #: flask_security/core.py:148
 #, python-format
 msgid "Thank you. Confirmation instructions have been sent to %(email)s."
 msgstr ""
+"Mulțumesc. Instrucțiunile pentru confirmare au fost trimise la %(email)s."
 
 #: flask_security/core.py:151
 msgid "Thank you. Your email has been confirmed."
-msgstr ""
+msgstr "Mulțumesc. Email-ul a fost confirmat."
 
 #: flask_security/core.py:152
 msgid "Your email has already been confirmed."
-msgstr ""
+msgstr "Emailul tău a fost confirmat deja."
 
 #: flask_security/core.py:153
 msgid "Invalid confirmation token."
-msgstr ""
+msgstr "Token de confirmare nevalid."
 
 #: flask_security/core.py:155
 #, python-format
 msgid "%(email)s is already associated with an account."
-msgstr ""
+msgstr "%(email)s este deja asociat cu un cont."
 
 #: flask_security/core.py:158
 msgid "Password does not match"
-msgstr ""
+msgstr "Parola nu se potrivește"
 
 #: flask_security/core.py:159
 msgid "Passwords do not match"
-msgstr ""
+msgstr "Parolele nu sunt identice"
 
 #: flask_security/core.py:160
 msgid "Redirections outside the domain are forbidden"
-msgstr ""
+msgstr "Redirectarea în afara domeniului este interzisă"
 
 #: flask_security/core.py:162
 #, python-format
 msgid "Instructions to reset your password have been sent to %(email)s."
 msgstr ""
+"Instrucțiunile pentru resetarea propriei parole au fost trimise la "
+"%(email)s."
 
 #: flask_security/core.py:167
 #, python-format
@@ -97,19 +100,21 @@ msgid ""
 "You did not reset your password within %(within)s. New instructions have "
 "been sent to %(email)s."
 msgstr ""
+"Nu ți-ai resetat parola în intervalul de %(within)s. Noile instrucțiuni au "
+"fost trimise la %(email)s."
 
 #: flask_security/core.py:172
 msgid "Invalid reset password token."
-msgstr ""
+msgstr "Token de resetare nevalid."
 
 #: flask_security/core.py:173
 msgid "Email requires confirmation."
-msgstr ""
+msgstr "Email-ul necesită confirmare."
 
 #: flask_security/core.py:175
 #, python-format
 msgid "Confirmation instructions have been sent to %(email)s."
-msgstr ""
+msgstr "Instrucțiunile pentru confirmare au fost trimise la %(email)s."
 
 #: flask_security/core.py:180
 #, python-format
@@ -117,6 +122,8 @@ msgid ""
 "You did not confirm your email within %(within)s. New instructions to "
 "confirm your email have been sent to %(email)s."
 msgstr ""
+"Nu ai confirmat adresa de email în intervalul %(within)s. Noile instrucțiuni"
+" pentru confirmare au fost trimise la %(email)s."
 
 #: flask_security/core.py:188
 #, python-format
@@ -124,60 +131,62 @@ msgid ""
 "You did not login within %(within)s. New instructions to login have been "
 "sent to %(email)s."
 msgstr ""
+"Nu te-ai logat în intervalul %(within)s. Noile instrucțiuni pentru logare au"
+" fost trimise la %(email)s."
 
 #: flask_security/core.py:194
 #, python-format
 msgid "Instructions to login have been sent to %(email)s."
-msgstr ""
+msgstr "Instrucțiunile de logare au fost trimise la %(email)s."
 
 #: flask_security/core.py:197
 msgid "Invalid login token."
-msgstr ""
+msgstr "Token de logare nevalid."
 
 #: flask_security/core.py:198
 msgid "Account is disabled."
-msgstr ""
+msgstr "Contul a fost dezactivat."
 
 #: flask_security/core.py:199
 msgid "Email not provided"
-msgstr ""
+msgstr "Nu a fost introdus email-ul"
 
 #: flask_security/core.py:200
 msgid "Invalid email address"
-msgstr ""
+msgstr "Adresă de email nevalidă"
 
 #: flask_security/core.py:201
 msgid "Password not provided"
-msgstr ""
+msgstr "Parola nu a fost instrodusă"
 
 #: flask_security/core.py:202
 msgid "No password is set for this user"
-msgstr ""
+msgstr "Nu a fost setată o parolă pentru acest utilizator"
 
 #: flask_security/core.py:204
 #, python-format
 msgid "Password must be at least %(length)s characters"
-msgstr ""
+msgstr "Parola trebuie să aibă cel puțin %(length)s caractere"
 
 #: flask_security/core.py:207
 msgid "Password not complex enough"
-msgstr ""
+msgstr "Parola nu este îndeajuns de complexă"
 
 #: flask_security/core.py:208
 msgid "Password on breached list"
-msgstr ""
+msgstr "Parola se află pe lista celor sparte"
 
 #: flask_security/core.py:210
 msgid "Failed to contact breached passwords site"
-msgstr ""
+msgstr "Am eșuat în contactarea site-ului cu parole sparte"
 
 #: flask_security/core.py:213
 msgid "Specified user does not exist"
-msgstr ""
+msgstr "Utilizatorul indicat nu există"
 
 #: flask_security/core.py:214
 msgid "Invalid password"
-msgstr ""
+msgstr "Parolă nevalidă"
 
 #: flask_security/core.py:215
 msgid "Forgot password?"
@@ -187,27 +196,27 @@ msgstr "Ai uitat parola?"
 msgid ""
 "You successfully reset your password and you have been logged in "
 "automatically."
-msgstr ""
+msgstr "Ai reușit să resetezi parola și ai fost logat autormat."
 
 #: flask_security/core.py:224
 msgid "Your new password must be different than your previous password."
-msgstr ""
+msgstr "Parola nouă trebuie să fie diferită de cea anterioară."
 
 #: flask_security/core.py:227
 msgid "You successfully changed your password."
-msgstr ""
+msgstr "Ai modificat parola cu succes."
 
 #: flask_security/core.py:228
 msgid "Please log in to access this page."
-msgstr ""
+msgstr "Loghează-te pentru a accesa pagina."
 
 #: flask_security/core.py:229
 msgid "Please reauthenticate to access this page."
-msgstr ""
+msgstr "Reautentifică-te pentru a accesa pagina."
 
 #: flask_security/forms.py:48
 msgid "Email Address"
-msgstr ""
+msgstr "Adresa de email"
 
 #: flask_security/forms.py:49
 msgid "Password"
@@ -225,11 +234,11 @@ msgstr "Întregistrare"
 
 #: flask_security/forms.py:52
 msgid "Resend Confirmation Instructions"
-msgstr ""
+msgstr "Trimite încă o dată instrucțiunile pentru reconfirmare"
 
 #: flask_security/forms.py:53
 msgid "Recover Password"
-msgstr ""
+msgstr "Recuperează parola"
 
 #: flask_security/forms.py:54
 msgid "Reset Password"
@@ -241,7 +250,7 @@ msgstr "Reintrodu parola"
 
 #: flask_security/forms.py:56
 msgid "New Password"
-msgstr ""
+msgstr "Parolă nouă"
 
 #: flask_security/forms.py:57
 msgid "Change Password"
@@ -253,11 +262,11 @@ msgstr "Meniu"
 
 #: flask_security/templates/security/_menu.html:9
 msgid "Forgot password"
-msgstr ""
+msgstr "Parolă uitată"
 
 #: flask_security/templates/security/_menu.html:12
 msgid "Confirm account"
-msgstr ""
+msgstr "Confirmă contul"
 
 #: flask_security/templates/security/change_password.html:3
 msgid "Change password"
@@ -265,7 +274,7 @@ msgstr "Modifică parola"
 
 #: flask_security/templates/security/forgot_password.html:3
 msgid "Send password reset instructions"
-msgstr ""
+msgstr "Trimite instrucțiuni pentru resetarea parolei"
 
 #: flask_security/templates/security/reset_password.html:3
 msgid "Reset password"
@@ -273,7 +282,7 @@ msgstr "Resetează parola"
 
 #: flask_security/templates/security/send_confirmation.html:3
 msgid "Resend confirmation instructions"
-msgstr ""
+msgstr "Retrimite instrucțiuni pentru confirmare"
 
 #: flask_security/templates/security/email/change_notice.html:1
 msgid "Your password has been changed."
@@ -285,26 +294,26 @@ msgstr "Dacă nu ai schimbat parola,"
 
 #: flask_security/templates/security/email/change_notice.html:3
 msgid "click here to reset it"
-msgstr ""
+msgstr "apasă aici pentru a o reseta"
 
 #: flask_security/templates/security/email/confirmation_instructions.html:1
 msgid "Please confirm your email through the link below:"
-msgstr ""
+msgstr "Confirmă email-ul prin linkul de mai jos:"
 
 #: flask_security/templates/security/email/confirmation_instructions.html:3
 #: flask_security/templates/security/email/welcome.html:6
 msgid "Confirm my account"
-msgstr ""
+msgstr "Confirmă contul propriu"
 
 #: flask_security/templates/security/email/reset_instructions.html:1
 msgid "Click here to reset your password"
-msgstr ""
+msgstr "Apasă aici pentru a-ți reseta parola"
 
 #: flask_security/templates/security/email/welcome.html:1
 #, python-format
 msgid "Welcome %(email)s!"
-msgstr ""
+msgstr "Bine ai venit %(email)s!"
 
 #: flask_security/templates/security/email/welcome.html:4
 msgid "You can confirm your email through the link below:"
-msgstr ""
+msgstr "Poți să-ți confirmi email-ul prin link-ul de mai jos:"
